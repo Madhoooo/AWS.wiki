@@ -1,4 +1,4 @@
-Hi Friends In this blog we are going to see what is meant by AWS and Cloud Computing 
+                                                                CLOUD COMPUTING
 
 Let’s begin from scratch AWS is Abbreviated as “Amazon Web Services”  it was Founded on 3rd March 2006 
 In Simple Words AWS Means Cloud Computing Platform So what does cloud computing means?? 
@@ -52,5 +52,41 @@ Few IAAS Providers for your reference
 5.IBM Cloud – American Airlines
 6.Digital Ocean - Accenture
 
+In our Last Blog we saw about IAAS now we will see a brief description about SAAS and PAAS
+•	SAAS--- Software as a service it is a kind of delivering the applications, instead of installing a software you can simply connect it via the internet, the applications on SAAS runs on the SAAS provided servers, the lender will manage the application including the performance, availability and security
+•	It is also called as a web and on-demand based software
 
+Features of SAAS
+•	Low-cost
+•	Availability
+•	Security
+•	Better Performance 
+Industries Using SAAS
+•	AWS
+•	Microsoft
+•	CISCO
+•	GitHub
+•	Slack
+•	Oracle, etc
+
+PAAS-- Platform as a service In simple words PAAS Really means renting platform for developers to build an application in this case the developers will rely on Cloud Providers, this platform usually simplifies the development of Web Application from the developer’s point of view 
+Features of PAAS
+•	Low Price
+•	High-speed
+•	Easy to use
+•	Industries Providing PAAS
+•	Amazon Web Services
+•	IBM
+•	Microsoft
+•	Google
+
+
+So Finally. Why Choose AWS??
+•	Security
+•	Flexibility
+•	Deployment
+•	Performance
+•	Pricing
+
+Note: Also. Please be careful while using the services kindly turn off all the services post using it or else you might end up with heavy bills
 
